@@ -25,6 +25,41 @@ events = {
             extra: null,
         },
         {
+            _id: 67,
+            past: 0,
+            title: "[DETOX /// Money Laundering](/projects/money-laundering)",
+            subtitle: {
+                en: "Live music / performance",
+                de: "Live-Musik / Performance",
+            },
+            datetime: {
+                en: {
+                    date: "Nov 26th – Nov 30th, 2026",
+                    time: "tba",
+                },
+                de: {
+                    date: "26. – 30.11.2026",
+                    time: "tba",
+                },
+            },
+            venue: {
+                en: "Copenhagen, tba",
+                de: "Kopenhagen, tba",
+            },
+            collab: {
+                label: {
+                    en: "With:",
+                    de: "Mit:",
+                },
+                value: [
+                    "[Maja von Kriegstein](https://majavonkriegstein.eu)",
+                    "[DETOX](https://detox.wtf)",
+                ],
+            },
+            description: null,
+            extra: "[MINU_festival_for_expanded_music](https://minufestival.com/",
+        },
+        {
             _id: 66,
             past: 0,
             title: "[I’m a bad Jew](/projects/im_a_bad_jew)",
@@ -52,7 +87,7 @@ events = {
                     de: "Bei:",
                 },
                 value: [
-                    "[collecting dreams festival](https://collectingdreamsfestival.de)",
+                    "[collecting dreams festival](https://collectingdreamsfestival.de/programm-2026)",
                 ],
             },
             description: null,
@@ -69,7 +104,7 @@ events = {
             datetime: {
                 en: {
                     date: "Apr 18th, 2026",
-                    time: "1PM, 3PM, 5PN",
+                    time: "1PM, 3PM, 5PM",
                 },
                 de: {
                     date: "18.04.2026",
