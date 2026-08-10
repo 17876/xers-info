@@ -35,29 +35,29 @@ events = {
             datetime: {
                 en: {
                     date: "Nov 26th – Nov 30th, 2026",
-                    time: "tba",
+                    time: "",
                 },
                 de: {
-                    date: "26. – 30.11.2026",
-                    time: "tba",
+                    date: "26.–30.11.2026",
+                    time: "",
                 },
             },
             venue: {
-                en: "Copenhagen, tba",
-                de: "Kopenhagen, tba",
+                en: "Venue: Copenhagen, tba",
+                de: "Ort: Kopenhagen, tba",
             },
             collab: {
                 label: {
                     en: "With:",
                     de: "Mit:",
                 },
-                value: [
-                    "[Maja von Kriegstein](https://majavonkriegstein.eu)",
-                    "[DETOX](https://detox.wtf)",
-                ],
+                value: ["[Maja von Kriegstein](https://majavonkriegstein.eu)"],
             },
-            description: null,
-            extra: "[MINU_festival_for_expanded_music](https://minufestival.com/",
+            description: {
+                en: "[MINU_festival_for_expanded_music](https://minufestival.com/)",
+                de: "[MINU_festival_for_expanded_music](https://minufestival.com/)",
+            },
+            extra: null,
         },
         {
             _id: 66,
@@ -73,13 +73,13 @@ events = {
                     time: "",
                 },
                 de: {
-                    date: "18. – 20.09.2026",
+                    date: "18.–20.09.2026",
                     time: "",
                 },
             },
             venue: {
-                en: "Venue: tba",
-                de: "Ort: tba",
+                en: "Venue: Initiative Hüttenstraße, Hanover",
+                de: "Ort: Initiative Hüttenstraße, Hannover",
             },
             collab: {
                 label: {
@@ -90,7 +90,10 @@ events = {
                     "[collecting dreams festival](https://collectingdreamsfestival.de/programm-2026)",
                 ],
             },
-            description: null,
+            description: {
+                en: "Exhibition tour with me on Sep 18th, 2026, 4PM–5PM.",
+                de: "Ausstellungsbegehung mit mir am 18.09.2026, 16:00–17:00.",
+            },
             extra: null,
         },
         {
