@@ -450,28 +450,58 @@
     display: block;
     max-width: 95vh;
     max-height: 95vh;
-    /* height: 100%; */
-    width: auto;
     margin: auto;
-    /* border: 15px solid black; */
     border-radius: 0px;
-    /* border: 10px solid rgb(38, 38, 38); */
 }
 
 .cat-analog-photography .image-mount {
+    box-sizing: border-box;
     height: auto;
-    width: fit-content;
+    width:fit-content;
     background: #ffffff;
-    margin: 0px auto 0px auto;
+    /* margin: 0px auto 0px auto; */
     border: 15px solid rgb(40, 40, 40);
-    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+    /* box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3); */
     border-radius: 2px;
+    
 }
 
-.image-mount-label {
+.cat-analog-photography .image-mount-label-wrapper {
+    width: 100%;
+}
+
+.cat-analog-photography .image-mount-label {
+    width: fit-content;
     margin-left: auto;
     margin-right: auto;
-    width: fit-content;
+}
+
+/*scroll photo*/
+
+.cat-analog-photography .image-mount-label--scroll {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.cat-analog-photography .image-mount--scroll {
+    overflow-x: scroll;
+    overflow-y: hidden;
+    width: 100%;
+    max-width: 100%;
+    cursor: grab;
+    scrollbar-width:none;
+    -webkit-overflow-scrolling: touch;
+}
+
+
+.cat-analog-photography .image-mount--scroll img {
+    border-radius: 0;
+    display: block;
+    width: auto;
+    max-width: 95vh;
+    max-height: 95vh;
+    max-width: none;
 }
 
 /* .image-mount-label p {
@@ -493,6 +523,7 @@
 
 .cat-analog-photography .proj-article {
     flex: 0 1 95vh;
+    overflow: scroll;
 }
 
 /*****************************************/
@@ -694,4 +725,12 @@
         background: #d2d2d2;
         border: 5px solid black;
     }
+
+    .cat-analog-photography .image-mount--scroll img {
+    border-radius: 0;
+    display: block;
+    width: auto;
+    height: 30vh;
+    max-width: none;
+}
 }

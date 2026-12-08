@@ -29,15 +29,30 @@
       <div class="proj-article-meta">
         <div class="proj-article">
         <% for (const cur_block of project.content) {
-          if (cur_block.type=="img") { %>
-            <div class="image-mount-label">
+          if (cur_block.type=="img") { 
+            if (cur_block.variant=="scroll") {
+              %>
+              <div class="image-mount-label-wrapper">
+                <div class="image-mount-label--scroll">
+                  <div class="image-mount--scroll">
+                    <img src=<%=cur_block.src %> >
+                  </div>
+                  <%-cur_block.label %>
+                </div>
+              </div>
+              <%}
+            else {%>
+            <div class="image-mount-label-wrapper">
+              <div class="image-mount-label">
               <div class="image-mount">
                 <img src=<%=cur_block.src %> >
               </div>
             <%-cur_block.label %>
             </div>
+            </div>
+            <%}
         
-        <% } else if (cur_block.type=="gallery") { %>
+          } else if (cur_block.type=="gallery") { %>
             <%- include('./partials/gallery.ejs', { block: cur_block }) %>
         
         <% } else if (cur_block.type=="youtube") { %>

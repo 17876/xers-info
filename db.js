@@ -270,6 +270,30 @@ module.exports = {
                                 as: "block",
                                 in: {
                                     type: "$$block.type",
+                                    variant: {
+                                        $cond: {
+                                            if: {
+                                                $and: [
+                                                    {
+                                                        $eq: [
+                                                            "$$block.type",
+                                                            "img",
+                                                        ],
+                                                    },
+                                                    {
+                                                        $ne: [
+                                                            {
+                                                                $type: "$$block.variant",
+                                                            },
+                                                            "missing",
+                                                        ],
+                                                    },
+                                                ],
+                                            },
+                                            then: "$$block.variant",
+                                            else: "$$REMOVE",
+                                        },
+                                    },
                                     label: {
                                         $cond: {
                                             if: {
